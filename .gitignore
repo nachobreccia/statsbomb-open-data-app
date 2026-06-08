@@ -1,0 +1,7 @@
+events.csv
+streamlit_app/data/events.csv
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
